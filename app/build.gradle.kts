@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.vivek.moviemania"
+    namespace = "com.deepak.moviemania"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.vivek.moviemania"
+        applicationId = "com.deepak.moviemania"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
